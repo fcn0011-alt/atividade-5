@@ -1,0 +1,1 @@
+Incluído nos scripts a conexão com o banco de dados (SQL), criando a classe conexão e excluindo a classe tela de consulta, que a função foi mantida com a possibilidade de consulta na classe teladeemprestimo.
